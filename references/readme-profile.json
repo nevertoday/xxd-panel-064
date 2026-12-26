@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 064｜Indie Collage Page: turns the key subject, pose and relationship of a photo into a quiet, incomplete old-paper collage — torn paper pieces, aged paper textures, faded text fragments, thin hesitant pencil or ink lines and slightly misaligned joins, on a near-white paper ground with faint fibres, in paper tones, light grey, pale brown and old ink with only one or two colours from the photo as small accents, wide poetic whitespace and a few small typewriter words or fragments. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-064 or asks for torn-paper collage, archival scrapbook or typewriter-text collage art from a photo.",
-  "short_description": "独立拼贴页：把照片变成安静、残缺、带打字机小字的旧纸拼贴档案",
+  "short_description": "毛边旧纸片·手撕拼贴·干花标本夹：把照片变成安静、残缺、带打字机小字的旧纸拼贴档案",
   "zh-CN": {
-    "name": "独立拼贴页",
+    "name": "毛边旧纸片·手撕拼贴·干花标本夹",
+    "old_name": "独立拼贴页",
+    "open": "光滑反光的立体感全没了，画面拆成毛边旧纸片。半截褪色胶带粘在边角，留白处敲着几行打字机小字。",
+    "points": [
+      {
+        "title": "水洗粉牵着目光走",
+        "text": "圆角底座亮玫红图标那张，刺眼亮色褪成了水洗粉。整页最实的粉在中间毛边纸上，视线先落在这儿，再顺着同色左下纸条和右上粘花胶带斜着走，散在边角的碎块就串成一片了。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "一截粉胶带粘平前后景",
+        "text": "带玻璃球的珊瑚粉本子那张，原图左侧花枝糊成虚影。成品画成清晰的细干枝，用一截粉胶带斜粘到本子左下角，原本一前一后的两样东西，像标本一样被贴平在同一页纸上。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "画面讲究糙和细配对：一边用手撕毛边旧纸和错位残片往外散开，另一边拿细铅笔线配工整的打字机小字往里收紧。两样同时写进去，既留得住旧纸的松弛感，整体也不散。",
+    "trick_prompt": "浅白纤维旧纸底，主体用毛边手撕纸片错位叠贴，只借原图一两种褪淡颜色点缀；边缘穿插极细铅笔线，留白处散落小型打字机短句。",
+    "when": "桌角一只玻璃杯、窗边一枝干花、一本摊开的旧书，或亮晶晶的立体图标。",
     "tagline": "把照片变成一页安静、残缺、带时间感的旧纸拼贴档案。",
     "look": "照片里的主体和关系被拆成几片手撕旧纸、淡化的文字残片和细细的铅笔或墨线，边缘残缺、拼接略有错位，但一眼仍认得出原物。颜色以纸张本色、浅灰、淡褐和旧墨色为主，只从照片里取一两种颜色用在一条纸带或一个记号上。底子是接近白色、带轻微纸纹的纸面，主体常常偏在一边，周围留大片空白。文字是很小的打字机字，可横可竖，零散地贴在边缘或沿着主体排开。",
     "traits": ["手撕纸边", "旧纸拼贴", "铅笔墨线", "打字机小字", "档案感", "诗性留白"],

@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-064"
-  short_description: "独立拼贴页：把照片变成安静、残缺、带打字机小字的旧纸拼贴档案"
+  short_description: "毛边旧纸片·手撕拼贴·干花标本夹：把照片变成安静、残缺、带打字机小字的旧纸拼贴档案"
   default_prompt: "Use $xxd-panel-064 to turn my photo into Indie Collage Page artwork."
 
 policy:
