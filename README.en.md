@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 064｜Indie Collage Page
+# XXD Panel 064｜Ragged Paper · Torn-Paper Collage · Pressed-Flower Folder
 
 **Turns a photo into a quiet, incomplete old-paper collage page that feels like a personal archive.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+All that glossy, reflective 3D look is gone, and the image is pulled apart into ragged scraps of old paper. Short strips of faded tape stick to the corners, with a few lines of small typewriter text tapped out in the blank space.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Washed pink guides your eye"><br><strong>Washed pink guides your eye</strong><br>In the one with the bright magenta icon on a rounded-square base, that harsh colour has faded to a washed pink. The strongest pink on the whole page sits on the ragged paper in the middle, so your eye lands there first. From there, follow that same pink diagonally out to the matching strip at the bottom left and the tape holding the flower sprig at the top right. That ties the loose scraps around the edges into one whole.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Pink tape flattens foreground and background"><br><strong>Pink tape flattens foreground and background</strong><br>In the one with the coral-pink notebook and the glass sphere, the flower branch on the left of the photo is a soft blur. The finished piece draws it as a crisp, fine dried twig, stuck onto the notebook's bottom-left corner with a diagonal strip of pink tape. Two things that used to sit one in front of the other end up taped flat onto the same page, just like specimens.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The trick is pairing rough with fine. Let a torn-paper collage of ragged old scraps and slightly offset pieces drift outward, while fine pencil lines and neat, small typewriter text pull everything back in. Put both in your prompt together, and you keep the relaxed feel of old paper without the page falling apart.
+
+Copy this line:
+
+> Pale off-white aged paper background with visible fibres; build the subject as a slightly offset, layered torn-paper collage with ragged hand-torn edges, borrowing only one or two faded colours from the original photo as small accents. Thread very fine pencil lines around the edges and scatter short phrases in small typewriter font across the white space.
+
+**When to use it:** A glass on the corner of a table, a dried flower stem by the window, an open old book, or a shiny 3D icon.
+
+**Formerly:** Indie Collage Page<br>**Keywords:** Torn paper edges · Old-paper collage · Pencil and ink line · Typewriter text · Archival feel · Poetic whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 064 prompt.
 
-- **What it looks like:** The subject and its relationships are broken into a few torn scraps of old paper, faded text fragments and thin pencil or ink lines, with ragged edges and slightly misaligned joins, yet the original is still easy to recognise. The colours are paper tones, light grey, pale brown and old ink, with only one or two colours from the photo on a paper strip or a small mark. The ground is near-white paper with faint fibres, and the subject often sits to one side with wide empty space around it. The text is tiny typewriter type, horizontal or vertical, scattered along edges or following the subject.
-- **Keywords:** Torn paper edges · Old-paper collage · Pencil and ink line · Typewriter text · Archival feel · Poetic whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

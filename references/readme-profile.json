@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 064｜Indie Collage Page: turns the key subject, pose and relationship of a photo into a quiet, incomplete old-paper collage — torn paper pieces, aged paper textures, faded text fragments, thin hesitant pencil or ink lines and slightly misaligned joins, on a near-white paper ground with faint fibres, in paper tones, light grey, pale brown and old ink with only one or two colours from the photo as small accents, wide poetic whitespace and a few small typewriter words or fragments. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-064 or asks for torn-paper collage, archival scrapbook or typewriter-text collage art from a photo.",
+  "skill_description": "XXD Panel 064｜Ragged Paper · Torn-Paper Collage · Pressed-Flower Folder: turns the key subject, pose and relationship of a photo into a quiet, incomplete old-paper collage — torn paper pieces, aged paper textures, faded text fragments, thin hesitant pencil or ink lines and slightly misaligned joins, on a near-white paper ground with faint fibres, in paper tones, light grey, pale brown and old ink with only one or two colours from the photo as small accents, wide poetic whitespace and a few small typewriter words or fragments. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-064 or asks for torn-paper collage, archival scrapbook or typewriter-text collage art from a photo. Formerly Indie Collage Page.",
   "short_description": "毛边旧纸片·手撕拼贴·干花标本夹：把照片变成安静、残缺、带打字机小字的旧纸拼贴档案",
   "zh-CN": {
     "name": "毛边旧纸片·手撕拼贴·干花标本夹",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Indie Collage Page",
+    "name": "Ragged Paper · Torn-Paper Collage · Pressed-Flower Folder",
+    "old_name": "Indie Collage Page",
+    "open": "All that glossy, reflective 3D look is gone, and the image is pulled apart into ragged scraps of old paper. Short strips of faded tape stick to the corners, with a few lines of small typewriter text tapped out in the blank space.",
+    "points": [
+      {
+        "title": "Washed pink guides your eye",
+        "text": "In the one with the bright magenta icon on a rounded-square base, that harsh colour has faded to a washed pink. The strongest pink on the whole page sits on the ragged paper in the middle, so your eye lands there first. From there, follow that same pink diagonally out to the matching strip at the bottom left and the tape holding the flower sprig at the top right. That ties the loose scraps around the edges into one whole.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Pink tape flattens foreground and background",
+        "text": "In the one with the coral-pink notebook and the glass sphere, the flower branch on the left of the photo is a soft blur. The finished piece draws it as a crisp, fine dried twig, stuck onto the notebook's bottom-left corner with a diagonal strip of pink tape. Two things that used to sit one in front of the other end up taped flat onto the same page, just like specimens.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "The trick is pairing rough with fine. Let a torn-paper collage of ragged old scraps and slightly offset pieces drift outward, while fine pencil lines and neat, small typewriter text pull everything back in. Put both in your prompt together, and you keep the relaxed feel of old paper without the page falling apart.",
+    "trick_prompt": "Pale off-white aged paper background with visible fibres; build the subject as a slightly offset, layered torn-paper collage with ragged hand-torn edges, borrowing only one or two faded colours from the original photo as small accents. Thread very fine pencil lines around the edges and scatter short phrases in small typewriter font across the white space.",
+    "when": "A glass on the corner of a table, a dried flower stem by the window, an open old book, or a shiny 3D icon.",
     "tagline": "Turns a photo into a quiet, incomplete old-paper collage page that feels like a personal archive.",
     "look": "The subject and its relationships are broken into a few torn scraps of old paper, faded text fragments and thin pencil or ink lines, with ragged edges and slightly misaligned joins, yet the original is still easy to recognise. The colours are paper tones, light grey, pale brown and old ink, with only one or two colours from the photo on a paper strip or a small mark. The ground is near-white paper with faint fibres, and the subject often sits to one side with wide empty space around it. The text is tiny typewriter type, horizontal or vertical, scattered along edges or following the subject.",
     "traits": ["Torn paper edges", "Old-paper collage", "Pencil and ink line", "Typewriter text", "Archival feel", "Poetic whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "インディー・コラージュ頁",
-    "tagline": "写真を、静かで欠けがあり、時間の流れを感じる古紙コラージュの一頁にします。",
+    "name": "毛羽立つ古い紙片・ちぎり紙のコラージュ・押し花の標本帳",
+    "old_name": "インディー・コラージュ頁",
+    "open": "つるりと光る立体感はすっかり消え、絵は手でちぎった毛羽立つ古い紙片に分解されています。隅には色あせたテープの切れ端が貼られ、余白にはタイプライター体の小さな文字が数行打たれています。",
+    "points": [
+      {
+        "title": "視線を斜めに運ぶ淡いピンク",
+        "text": "角丸の台座に、明るいローズピンクのアイコンが乗った1枚です。まぶしい派手な色は、洗いざらしのような淡いピンクに褪せています。紙面でいちばん濃いピンクは中央の毛羽立った紙片にあり、まずそこに目が留まります。そこから同じ色の左下の紙片と右上の花を留めるテープへと斜めにたどれるので、端や隅に散らばった切れ端まで1つにつながって見えます。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "ピンクのテープで同じ紙面へ",
+        "text": "ガラス玉が写った、コーラルピンクのノートの1枚です。元の写真では左側の花の枝が大きくぼけていますが、仕上がりではくっきりとした乾いた細い枝に描き直されています。それを短いピンクのテープでノートの左下の角に斜めに貼り留めることで、手前と奥に分かれていた2つの物が、標本のように同じ1枚の紙へ平らに収まりました。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "コツは「粗さ」と「繊細さ」をセットにすることです。手でちぎった毛羽立つ古紙や、位置をずらした切れ端を外へと散らしつつ、細い鉛筆線と整ったタイプライター体の小さな文字で内へと引き締めます。この2つを同時に書き込んでおくと、古紙らしいゆるい空気感を残しながら、画面全体がバラバラにならずにまとまります。",
+    "trick_prompt": "繊維の入った白っぽい古紙を背景に、モチーフは手でちぎった毛羽立つ紙片を少しずらして重ね貼りして作る。元の画像から褪せた色を1〜2色だけ借りてアクセントにし、縁には極細の鉛筆線を織り交ぜ、余白にタイプライター体の小さな文字で短いフレーズを散らす。",
+    "when": "テーブルの角のグラス1個、窓辺のドライフラワー1本、開いたままの古本1冊、あるいはつやつや光る立体アイコン。",
+    "tagline": "写真を、歳月を感じる古い紙のコラージュで、静かでところどころ欠けた、アーカイブの1ページにします。",
     "look": "写真の主役と関係は、手でちぎった古紙の切れ端、薄れた文字の断片、細い鉛筆やインクの線に分けられます。縁は欠け、継ぎ目は少しずれていますが、元の姿はすぐにわかります。色は紙の地色、薄いグレー、淡い茶、古いインクの色が中心で、写真から取った一、二色を紙テープや小さな印にだけ使います。地はかすかな繊維のあるほぼ白い紙で、主役は片側に寄り、まわりに広い余白が残ります。文字はごく小さなタイプライター書体で、横にも縦にも、縁に散らしたり主役に沿わせたりします。",
-    "traits": ["ちぎった紙の縁", "古紙コラージュ", "鉛筆とインクの線", "タイプライター文字", "アーカイブ感", "詩的な余白"],
+    "traits": ["手ちぎりの紙の縁", "古い紙のコラージュ", "鉛筆とインクの線", "タイプライター体の小さな文字", "アーカイブ感", "詩的な余白"],
     "good": [
       "記憶を感じさせる人物写真：お年寄りの肖像、家族写真、窓辺の後ろ姿",
       "旅や場所の写真：駅、海沿いの小道、古い家",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "인디 콜라주 페이지",
-    "tagline": "사진을 조용하고 이지러졌으며 시간의 흔적이 느껴지는 옛 종이 콜라주 한 장으로 바꿉니다.",
+    "name": "거친 헌 종이 · 찢어 붙인 콜라주 · 말린 꽃 표본첩",
+    "old_name": "인디 콜라주 페이지",
+    "open": "매끈하게 반짝이던 입체감은 싹 사라지고, 그림은 가장자리가 거친 헌 종잇조각으로 쪼개졌어요. 구석엔 색 바랜 짧은 테이프가 붙어 있고, 여백엔 작은 타자기 글씨가 몇 줄 찍혀 있어요.",
+    "points": [
+      {
+        "title": "물 빠진 핑크가 잇는 시선",
+        "text": "둥근 모서리 받침 위 쨍한 진분홍 아이콘 그림이에요. 눈부시던 그 쨍한 색이 물 빠진 핑크로 가라앉았어요. 페이지 전체에서 가장 진한 핑크가 가운데 거친 종이에 있어서 시선이 먼저 거기에 닿고, 같은 색 왼쪽 아래 종이 띠와 오른쪽 위 꽃을 붙인 테이프를 따라 대각선으로 흘러가요. 덕분에 구석에 흩어진 조각들도 하나로 묶여 보여요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "앞뒤를 납작하게 붙인 핑크 테이프",
+        "text": "유리구슬이 옆에 놓인 코랄 핑크 수첩 그림이에요. 원본 왼쪽에 있던 꽃가지는 초점이 나가 흐릿하게 번져 있었어요. 그림에선 이걸 또렷하고 가는 마른 가지로 바꾼 뒤, 핑크 테이프 한 조각으로 수첩 왼쪽 아래 모서리에 비스듬히 붙여 버렸어요. 원래 앞뒤로 떨어져 있던 꽃가지와 수첩이 표본처럼 한 장의 종이 위에 납작하게 눌려 붙었어요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "거칠고 섬세한 요소를 짝지어 쓰는 게 포인트예요. 한쪽에선 손으로 찢어 붙인 거친 헌 종이와 어긋난 조각들이 바깥으로 느슨하게 퍼지게 두고, 다른 쪽에선 가는 연필선과 반듯한 작은 타자기 글씨로 그림을 안쪽으로 잡아 줘요. 둘을 함께 넣어야 헌 종이의 느슨한 느낌은 살리면서도 그림이 흐트러지지 않아요.",
+    "trick_prompt": "종이 결이 보이는 연한 흰빛 헌 종이 배경, 피사체는 가장자리가 거친 종잇조각을 어긋나게 겹친 찢어 붙인 콜라주, 원본에서 색 1~2가지만 빌려 와 바랜 톤으로 포인트를 줌, 가장자리 곳곳에 아주 가는 연필선 추가, 여백에 작은 타자기 글씨의 짧은 문장을 드문드문 배치함.",
+    "when": "책상 모서리의 유리컵 하나, 창가의 말린 꽃 한 가지, 펼쳐 둔 헌 책 한 권, 또는 반짝이는 입체 아이콘.",
+    "tagline": "사진을 시간의 흔적이 담긴 조용하고 불완전한 헌 종이 콜라주 아카이브 한 페이지로 바꿉니다.",
     "look": "사진 속 주인공과 관계는 손으로 찢은 옛 종이 조각, 바랜 글자 조각, 가는 연필이나 잉크 선으로 나뉩니다. 가장자리는 떨어져 나가고 이음매는 살짝 어긋나지만 원래 모습은 바로 알아볼 수 있습니다. 색은 종이 본래 색, 연회색, 옅은 갈색, 오래된 먹색이 중심이고, 사진에서 고른 한두 가지 색은 종이 띠나 작은 표시에만 씁니다. 바탕은 옅은 섬유 결이 있는 거의 흰 종이이며, 주인공은 한쪽으로 치우치고 주변에 넓은 여백이 남습니다. 글자는 아주 작은 타자기 서체로, 가로나 세로로 가장자리에 흩어지거나 주인공을 따라 놓입니다.",
-    "traits": ["찢은 종이 가장자리", "옛 종이 콜라주", "연필·잉크 선", "타자기 글씨", "아카이브 느낌", "시적인 여백"],
+    "traits": ["손으로 찢은 종이 가장자리", "헌 종이 콜라주", "연필선과 잉크선", "작은 타자기 글씨", "아카이브 느낌", "시적인 여백"],
     "good": [
       "기억이 담긴 인물 사진: 노인의 초상, 가족사진, 창가의 뒷모습",
       "여행과 장소 사진: 기차역, 바닷가 오솔길, 오래된 집",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "صفحة كولاج مستقلة",
-    "tagline": "يحوّل الصورة إلى صفحة كولاج هادئة ناقصة من ورق قديم، كأنها من أرشيف شخصي.",
+    "name": "ورق قديم بحواف خشنة · كولاج الورق الممزق · ملف زهور مجففة",
+    "old_name": "صفحة كولاج مستقلة",
+    "open": "اختفى السطح الأملس اللامع والعمق ثلاثي الأبعاد تماماً، وتفكّكت الصورة إلى قصاصات ورق قديم بحواف خشنة. أُلصقت قطعة شريط لاصق باهت عند الزاوية، وطُبعت في المساحة البيضاء بضعة أسطر صغيرة بخط الآلة الكاتبة.",
+    "points": [
+      {
+        "title": "الوردي المغسول يقود العين",
+        "text": "في صورة الأيقونة ذات اللون الفوشي اللامع فوق القاعدة مستديرة الزوايا، بهت اللون الصارخ إلى وردي مغسول. تتركّز أقوى درجة من الوردي في القصاصة خشنة الحواف بوسط الصفحة، فتقع العين عليها أولاً. من هناك تنتقل في مسار مائل عبر شريط الورق الوردي أسفل اليسار وشريط اللصق الذي يثبّت الزهرة أعلى اليمين، وهما من اللون نفسه، فتترابط القصاصات المتناثرة عند الزوايا في تكوين واحد.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "شريط لاصق وردي يسطّح العمق",
+        "text": "في صورة الدفتر ذي اللون الوردي المرجاني وإلى جانبه كرة زجاجية، يبدو غصن الزهر على يسار الصورة الأصلية ضبابياً وغير واضح. في العمل النهائي رُسم على هيئة غصن جاف رفيع واضح التفاصيل، وأُلصق عند الزاوية السفلى اليسرى للدفتر بقطعة شريط لاصق وردي مائلة. وهكذا استقرّ عنصران كان أحدهما أمام الآخر مسطّحَين على الصفحة نفسها كعيّنة نباتية.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "تقوم الفكرة على مقابلة الخشن بالدقيق: من جهة، قصاصات ورق قديم ممزقة يدوياً بحواف خشنة وأجزاء موضوعة بإزاحة تمتد إلى الخارج؛ ومن جهة أخرى، خطوط قلم رصاص رفيعة مع أسطر صغيرة مرتّبة بخط الآلة الكاتبة تشدّ التكوين إلى الداخل. الجمع بينهما يحفظ الطابع العفوي للورق القديم دون أن تتشتّت الصورة.",
+    "trick_prompt": "خلفية ورق قديم بلون أبيض فاتح بألياف ظاهرة، يُعاد بناء العنصر الرئيسي بأسلوب كولاج الورق الممزق عبر قصاصات بحواف خشنة متراكبة بإزاحة، مع الاكتفاء باستعارة لون أو لونين باهتَين من الصورة الأصلية للمسات محدودة؛ تتخلّل الحواف خطوط قلم رصاص رفيعة جداً، وتتناثر في المساحة البيضاء عبارات قصيرة صغيرة بخط الآلة الكاتبة.",
+    "when": "كوب زجاجي عند زاوية الطاولة، أو غصن زهر جاف بجانب النافذة، أو كتاب قديم مفتوح، أو أيقونة ثلاثية الأبعاد لامعة.",
+    "tagline": "يحوّل الصورة بأسلوب كولاج الورق القديم الممزق إلى صفحة أرشيف هادئة وغير مكتملة تحمل أثر الزمن.",
     "look": "يُفكَّك العنصر الرئيسي وعلاقاته إلى قصاصات قليلة من ورق قديم ممزّق باليد، وبقايا نصوص باهتة، وخطوط رفيعة بالقلم الرصاص أو الحبر، بحواف ناقصة ووصلات منزاحة قليلاً، ومع ذلك يبقى الأصل سهل التعرّف. الألوان هي ألوان الورق والرمادي الفاتح والبني الباهت والحبر القديم، مع لون أو لونين فقط من الصورة على شريط ورقي أو علامة صغيرة. الأرضية ورق قريب من الأبيض بألياف خفيفة، وكثيراً ما يقف العنصر في جانب وحوله فراغ واسع. النص صغير جداً بحرف الآلة الكاتبة، أفقياً أو عمودياً، مبعثراً على الحواف أو ممتداً مع العنصر.",
-    "traits": ["حواف ورق ممزّق", "كولاج ورق قديم", "خط رصاص وحبر", "حرف الآلة الكاتبة", "طابع أرشيفي", "فراغ شاعري"],
+    "traits": ["حواف ورق ممزقة يدوياً", "كولاج الورق القديم الممزق", "خطوط قلم رصاص وحبر", "نصوص صغيرة بخط الآلة الكاتبة", "طابع أرشيفي", "مساحة بيضاء شاعرية"],
     "good": [
       "صور أشخاص تحمل ذكرى: وجه مسنّ، صورة عائلية، شخص من الخلف عند نافذة",
       "صور السفر والأماكن: محطة قطار، طريق صغير قرب البحر، بيت قديم",
